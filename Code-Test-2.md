@@ -20,9 +20,13 @@ b) Describe the performance characteristics of your solution using Big O notatio
 Write a program that reads the data from the file and outputs the following:
 
  1. The id and user name of the user with the highest number of followers.
- 3. The id and user name of the user who posted closest to our office in Boston (GPS coordinates are latitude: 42.356680, longitude: -71.060395)
+ 1. The id and user name of the user who posted closest to our office in Boston (GPS coordinates are latitude: 42.356680, longitude: -71.060395)
 
 You can email your answers back to me or use gist or via whatever means you think is best. Once I have them I will review with some other members of the engineering team. 
 
 ## posts.json
 https://gist.github.com/dnlbyl/439909211045a48d50ed797633c227d7
+
+## Alternate Questions
+
+ 1. The id and user name of the user with the most posts.
