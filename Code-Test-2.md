@@ -8,8 +8,11 @@ We believe this should take less than 3 hours to complete, but understand you ma
 
 2) a) Write a function that takes two arrays of integers and returns true if the second array is a subset of the first, or false otherwise. 
 e.g. 
+
+```
 is_subset([5,2,6,7], [7,2]) -> true
 is_subset([5,2,6,7], [1,7]) -> false
+```
 
 b) Describe the performance characteristics of your solution using Big O notation.
 
