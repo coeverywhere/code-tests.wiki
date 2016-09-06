@@ -18,9 +18,10 @@ b) Describe the performance characteristics of your solution using Big O notatio
 
 3) We have some social network posts in a JSON-encoded file (posts.json, attached). We want to learn about the users who made these posts. 
 Write a program that reads the data from the file and outputs the following:
- a) The id and user name of the user with the highest number of followers.
- b) The id and user name of the user with the most posts.
- c) The id and user name of the user who posted closest to our office in Boston (GPS coordinates are latitude: 42.356680, longitude: -71.060395)
+
+ 1. The id and user name of the user with the highest number of followers.
+ 2. The id and user name of the user with the most posts.
+ 3. The id and user name of the user who posted closest to our office in Boston (GPS coordinates are latitude: 42.356680, longitude: -71.060395)
 
 You can email your answers back to me or use gist or via whatever means you think is best. Once I have them I will review with some other members of the engineering team. 
 
