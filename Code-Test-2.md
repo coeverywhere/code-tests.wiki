@@ -23,3 +23,6 @@ Write a program that reads the data from the file and outputs the following:
  c) The id and user name of the user who posted closest to our office in Boston (GPS coordinates are latitude: 42.356680, longitude: -71.060395)
 
 You can email your answers back to me or use gist or via whatever means you think is best. Once I have them I will review with some other members of the engineering team. 
+
+## posts.json
+https://gist.github.com/dnlbyl/439909211045a48d50ed797633c227d7
