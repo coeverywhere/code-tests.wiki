@@ -1,6 +1,6 @@
 ## Instructions
 
-In answering the code questions, please submit production ready code (for example, imagine this is going to be a tool used by people in our company and worked on by other members of the engineering team). Tests and well written code are expected. We recommend you use whatever language you feel strongest in.
+In answering the code questions, please submit production ready code (for example, imagine this is going to be a tool used by people in our company and worked on by other members of the engineering team). Tests, documentation, and well written code are expected. We recommend you use whatever language you feel strongest in.
 
 We believe this should take less than 3 hours to complete, but understand you may have other commitments and time constraints. Please let me know (roughly) when we should expect your answers (e.g. “over the weekend”, "end of the week"). Let me know if you need more time.
 
